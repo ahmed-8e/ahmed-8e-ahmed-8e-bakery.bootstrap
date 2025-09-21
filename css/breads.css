@@ -1,0 +1,220 @@
+body{
+    font-family: sans-serif;
+}
+:root{
+--yellow-color:#f2952d;
+--section-color:#fafafa;
+}
+
+html{
+scroll-behavior: smooth;
+}
+/* Navigation */
+.navbar{
+    background-color: white;
+    box-shadow: 0 0 30px #eee;
+}
+.navbar .navbar-toggler[aria-expanded="true"] {
+    border-color: var(--yellow-color);
+}
+.navbar .navbar-toggler[aria-expanded="true"]:hover .navbar-collapse{
+    display: block;
+}
+/* .navbar .navbar-toggler:hover{
+    display: block;
+} */
+@media (max-width: 1023px) {
+    .navbar .navbar-nav {
+        width: 50%;
+    }
+}
+.navbar .navbar-nav .nav-link{
+    color: var(--yellow-color);
+    border: 0.5px solid rgba(246, 246, 246, 1);
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: 700;
+    transition: 0.4s;
+}
+.navbar .navbar-nav .nav-link:hover{
+    color: white;
+    background-color: var(--yellow-color);
+}
+.navbar .navbar-nav li a:hover{
+    margin-left: 10px;
+}
+.navbar .navbar-nav .nav-link:hover{
+    background-color: var(--yellow-color);
+    color: white;
+}
+.navbar .navbar-nav{
+    width: 100%;
+}
+.navbar .navbar-toggler:focus{
+    box-shadow: none;
+}
+/* Navigation */
+/* Landing */
+.landing{
+    background-image: url(../imgs/landing.jpg);
+    background-size: cover;
+    height: calc(100%-66px);
+ }
+.landing .parent{
+    margin-bottom: -30px
+}
+.landing .parent .info h1{
+    letter-spacing: 7px;
+}
+.landing .parent .info h2{
+    font-size: 130px;
+    line-height: .8;
+}
+@media(max-width:676px){
+    .landing .parent .info h2{
+        font-size: 60px;
+    }
+}
+/* Landing */
+/* BAKING */
+.baking .container img{
+    width: 65px;
+    height: 65px;
+}
+/* BAKING */
+/* BLACK */
+.black{
+    background-color: black;
+}
+.black .container img{
+    margin-bottom: -55px;
+    margin-left: -11px;
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+    .black .container h2 {
+        font-size: 38px;
+    }
+}
+.black .container a{
+    transition: .4s;
+    color: white;
+    position: relative;
+}
+.black .container a:hover{
+    color: black;
+    background-color: white;
+    box-shadow: 0 0 30px #eee;
+}
+/* BLACK */
+/* OUR BREAD */
+.our-bread{
+    background-color: var(--section-color);
+}
+.our-bread .container .row .box{
+    box-shadow: rgb(238, 238, 238) 0px 0px 30px;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+.our-bread .container .row .box:hover{
+    transform: translateY(-10px);
+}
+.our-bread .container .row .box img {
+    border-radius: 15px;
+}
+.our-bread a{
+    color: var(--yellow-color);
+    background-color: white;
+    transition: .4s;
+    border: solid .5px rgb(246, 246, 246) ;
+    box-shadow: rgb(246, 246, 246) 0px 0px 5px;
+}
+.our-bread a:hover{
+    color: white;
+    background-color: var(--yellow-color);
+}
+/* OUR BREAD */
+/* WHY US  */
+.why-us .container a{
+    transition: .4s;
+    color: black;
+    border: 1px solid black;
+}
+.why-us .container a:hover{
+    color: white;
+    background-color: black;
+    box-shadow: 0 0 30px black;
+}
+/* WHY US  */
+/* SWEET-MENU  */
+.sweet-menu {
+    background-image: url(../imgs/sweets.jpg);
+    background-size: cover;
+}
+.sweet-menu .container h1 {
+    text-shadow: 0 0 30px white;
+    font-size: 55px;
+}
+.sweet-menu .container .box {
+    border-radius: 10px;
+}
+.sweet-menu .container .box .link li {
+    position: relative;
+    margin-left: 20px;
+}
+.sweet-menu .container .box .link li::before {
+    content: "";
+    position: absolute;
+    width: 12px;
+    height: 1px;
+    background-color: black;
+    left: 0px;
+    top: 50%;
+    transform: translatey(-50%);
+}
+/* SWEET-MENU  */
+/* our-fresh */
+.our-fresh{
+    background-color: white;
+}
+.our-fresh .info .sd{
+    font-size: 55px;
+}
+.our-fresh .info a{
+    transition: .4s;
+    color: black;
+    border: 1px solid black;
+}
+.our-fresh .info a:hover{
+    color: white;
+    background-color: black;
+    box-shadow: 0 0 30px black;
+}
+/* our-fresh */
+/* contact us */
+.contact-us{
+    background-image: url(../imgs/contact.jpg);
+    background-size: cover;
+}
+
+.contact-us .container .box {
+    background-color: rgba(0, 0, 0, 0.7);
+    border-radius: 10px;
+}
+.contact-us .container .box h2{
+    color: var(--yellow-color);
+}
+.contact-us .container .box .info a{
+    color: var(--yellow-color);
+}
+/* contact us */
+/* footer */
+.designer h2{
+    font-size: 15px;
+}
+.designer h2 span:first-of-type {
+    color: var(--yellow-color);
+}
+.designer h2 span:last-of-type {
+    color: var(--yellow-color);
+}
+/* footer */
